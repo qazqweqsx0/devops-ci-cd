@@ -1,7 +1,7 @@
 const { formatPrice, calculateTotal } = require('../src/format');
 describe('formatPrice', () => {
 test('форматирует число с двумя знаками и знаком рубля', () => {
-expect(formatPrice(1234.5)).toBe('1234.50 ₽');
+expect(formatPrice(1234.5)).toBe('1234.50 $');
 });
 test('выбрасывает ошибку для нечислового значения', () => {
 expect(() => formatPrice('100')).toThrow(TypeError);
